@@ -1,0 +1,11 @@
+{
+ "Executable": "/p/project1/atmlaml/strube1/FastChat/glm45.slurm",
+ "Site": "JURECA",
+ "Project": "westai0035",
+ "Group": "westai0035",
+ "Resources": {
+    "Queue" : "dc-hwai",
+    "Runtime": "24h",
+    "Nodes": "1"
+  }
+}
